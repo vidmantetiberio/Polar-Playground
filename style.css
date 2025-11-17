@@ -1,0 +1,66 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+*{
+  font-family:"Roboto Mono";
+  
+}
+
+.roboto-mono{
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+   scale:80%;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+  background-color:'black';
+}
+
+
+#row{
+  
+  background-color: black;
+    color:white;
+  padding-left:10px;
+  padding-top:0px;
+   font-size:10px;
+ 
+}
+input{
+  scale:80%;
+  background-color:lightgray;
+  border-style:none;
+  margin:10px;
+  padding:10px;
+  border-radius:10px;
+  width:40px;
+   font-size:13px;
+
+  
+}
+input:hover{
+   background-color:gray;
+}
+select{
+  font-size:13px;
+  scale:80%;
+  margin:0px;
+  background-color:lightgray;
+  border-style:none;
+  margin:10px;
+  padding:10px;
+  border-radius:10px;
+  height:45px;
+  width:250px;
+  vertical-align:middle;
+  
+}
+option:hover{
+   background-color:gray;
+}

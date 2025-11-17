@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/addons/p5.sound.min.js"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+    </style>
+
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta charset="utf-8" />
+  </head>
+  <body>
+    <main id="row">
+      <audio
+        id="audio"
+        src="https://assets.editor.p5js.org/66f4285c6ce9e61590214c46/8a12459f-66fe-41f6-8c5e-9bec15d4d390.mp3"
+      ></audio>
+
+      Speed<input label="speed" id="speedindicator" type="text" value="1" />
+      Degrees<input label="rotation" id="rotation" type="text" value="60" />
+
+      Background <select label="back" name="color" id="backgroundcolor">
+        <option name="color" value="dark">Dark</option>
+        <option name="color" value="light">Light</option>
+        <option name="color" value="random">Random</option>
+      </select>
+      <option></option>
+    </main>
+    <script src="sketch.js"></script>
+  </body>
+</html>
